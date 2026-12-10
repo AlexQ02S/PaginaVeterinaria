@@ -39,7 +39,7 @@
                     <li><a href="<?= BASE_URL ?>/index.php" class="hover:text-accent-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-accent-400"></i> Inicio</a></li>
                     <li><a href="<?= BASE_URL ?>/pages/servicios.php" class="hover:text-accent-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-accent-400"></i> Servicios</a></li>
                     <li><a href="<?= BASE_URL ?>/pages/nosotros.php" class="hover:text-accent-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-accent-400"></i> Nosotros</a></li>
-                   <li><a href="#" target="_blank" class="hover:text-accent-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-accent-400"></i> AXXIS</a></li>
+                   <li><a href="https://axxis.clinicatuhuella.com/" target="_blank" class="hover:text-accent-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-accent-400"></i> AXXIS</a></li>
                     
                 </ul>
             </div>
@@ -58,7 +58,7 @@
                     </li>
                     <li class="flex items-start gap-3">
                         <i class="fa-solid fa-clock text-accent-400 mt-1"></i>
-                        <span>Lun - Sáb: 09:00 - 18:00</span>
+                        <span>Lun - Sáb: 08:00 - 17:00</span>
                     </li>
                 </ul>
             </div>
